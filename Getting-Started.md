@@ -13,6 +13,7 @@ iOS 7.0+
 
 - Banner Ads(320x50)
 - Interstitial(FullScreen) Ads(320x480)
+- Native Ads(Custom layout)
 
 ## Integration Steps
 
@@ -28,6 +29,7 @@ Create a ZucksAdNetwork ad unit with reference to <a href="https://github.com/zu
 
 - To create inventory corresponding to Banner (320 x 50), select `バナー広告` from `広告の種類`
 - To create inventory corresponding to Fullscreen (320 x 480), select `全画面(縦)インタースティシャル` from `広告の種類`
+- To create inventory corresponding to Native(Custom layout), select `ネイティブ広告` from `広告の種類` and select `ネイティブ標準(114x114)` or `ネイティブビッグバナー(1200x628)` from `枠のサイズ`
 
 ## Setting up MoPub custom network
 
@@ -35,8 +37,9 @@ Set up a custom event class to link with ZucksAdNetwork on the MoPub dashboard.
 
 1. Open the Networks tab, add a network from "Add a Network" and select the Custom Native Network of Additional Networks.
 2. Set the following in "CUSTOM EVENT CLASS" of Ad Unit for which mediation is to be set.
-    - Banner : `ZucksMoPubMediationBannerCustomEvent`
-    - Interstitial(FullScreen) : `ZucksMoPubMediationFullScreenInterstitialCustomEvent`
+    - Banner : `MPZucksBannerCustomEvent`
+    - Interstitial(FullScreen) : `MPZucksFullScreenInterstitialCustomEvent`
+    - Native : `MPZucksNativeCustomEvent`
 3. Set the Frame ID obtained on Zucks Ad Network dashboard to "CUSTOM EVENT ClASS DATA" as follows.
 
         {"frameId":"<Enter your Zucks Frame ID here>"}
