@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- You will need a ZucksAdNetwork account.
+- You will need a Zucks Ad Network account.
 - You will need a MoPub account.
 
 ## Supported platforms
@@ -11,50 +11,51 @@ iOS 7.0+
 
 ## Supported Ad formats
 
-- Banner Ads(320x50)
-- Interstitial(FullScreen) Ads(320x480)
-- Native Ads(Custom layout)
+- Banner(320x50)
+- Medium(300x250)
+- Fullscreen
+- Native
 
 ## Integration Steps
 
-- Creating a ZucksAdNetwork Ad Unit
+- Creating a Zucks Ad Network Ad Unit
 - Setting up MoPub custom network
 - Incorporate SDK
     - Incorporate MoPub SDK
-    - Incorporate ZucksAdNetworkSDK and MoPub mediation adapter
+    - Incorporate Zucks Ad Network SDK and MoPub mediation adapter
 
-## Creating a ZucksAdNetwork Ad Unit
+## Creating a Zucks Ad Network Ad Unit
 
-Create a ZucksAdNetwork ad unit with reference to <a href="https://github.com/zucks/ZucksAdNetworkDocuments/blob/master/media/dashboard/Zucks-Ad-Network-creating-apps-and-ad-units-en.md" target="_blank">this document.</a>
+Create a Zucks Ad Network ad unit with reference to <a href="https://github.com/zucks/ZucksAdNetworkDocuments/blob/master/media/dashboard/Zucks-Ad-Network-creating-apps-and-ad-units-en.md" target="_blank">this document.</a>
 
-- To create inventory corresponding to Banner (320 x 50), select `バナー広告` from `広告の種類`
-- To create inventory corresponding to Fullscreen (320 x 480), select `全画面(縦)インタースティシャル` from `広告の種類`
-- To create inventory corresponding to Native(Custom layout), select `ネイティブ広告` from `広告の種類` and select `ネイティブ標準(114x114)` or `ネイティブビッグバナー(1200x628)` from `枠のサイズ`
+- To create inventory corresponding to Banner or Medium, select `バナー広告` from `広告の種類`
+- To create inventory corresponding to Fullscreen, select `全画面(縦)インタースティシャル` from `広告の種類`
+- To create inventory corresponding to Native, select `ネイティブ広告` from `広告の種類` and select `ネイティブ標準(114x114)` or `ネイティブビッグバナー(1200x628)` from `枠のサイズ`
 
 ## Setting up MoPub custom network
 
-Set up a custom event class to link with ZucksAdNetwork on the MoPub dashboard.
+Set up a custom event class to link with Zucks Ad Network on the MoPub dashboard.
 
-1. Open the Networks tab, add a network from "Add a Network" and select the Custom Native Network of Additional Networks.
-2. Set the following in "CUSTOM EVENT CLASS" of Ad Unit for which mediation is to be set.
-    - Banner : `MPZucksBannerCustomEvent`
-    - Interstitial(FullScreen) : `MPZucksFullScreenInterstitialCustomEvent`
+1. Open the Networks tab, add a network from "New network" and select the Custom SDK network of Custom networks.
+2. Set the following in "Custom Event Class" of Ad Unit for which mediation is to be set.
+    - Banner, Medium : `MPZucksBannerCustomEvent`
+    - Fullscreen : `MPZucksFullScreenInterstitialCustomEvent`
     - Native : `MPZucksNativeCustomEvent`
-3. Set the Frame ID obtained on Zucks Ad Network dashboard to "CUSTOM EVENT ClASS DATA" as follows.
+3. Set the Frame ID obtained on Zucks Ad Network dashboard to "Custom Event Class Data" as follows.
 
         {"frameId":"<Enter your Zucks Frame ID here>"}
 
 <img src="img/mopub_configure_mediation.png">
 
-Refer to the <a href="http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/" target="_blank">MoPub documentation</a> on how to set up a custom network.
+Refer to the <a href="https://developers.mopub.com/docs/ui/networks/#unsupported-network-setup" target="_blank">MoPub documentation</a> on how to set up a custom network.
 
 ## Incorporate MoPub SDK
 
-※ If you have already installed MoPubSDK, go to [Incorporate ZucksAdNetworkSDK and MoPub mediation adapter](#incorporate-zucksadnetworksdk-and-mopub-mediation-adapter)
+※ If you have already installed MoPubSDK, go to [Incorporate Zucks Ad Network SDK and MoPub mediation adapter](#incorporate-zucks-ad-network-sdk-and-mopub-mediation-adapter)
 
-Incorporate SDK with reference to <a href="https://github.com/mopub/mopub-ios-sdk/wiki/Getting-Started" target="_blank">this link</a>
+Incorporate SDK with reference to <a href="https://developers.mopub.com/docs/ios/getting-started/" target="_blank">this link</a>
 
-### Incorporate ZucksAdNetworkSDK and MoPub mediation adapter
+### Incorporate Zucks Ad Network SDK and MoPub mediation adapter
 
 #### Using CocoaPods
 
@@ -68,7 +69,7 @@ Then, run the following command
 
 #### Manually
 
-- Download ZucksAdNetworkSDK from <a href="https://github.com/zucks/ZucksAdNetworkSDK-iOS/releases/latest" target="_blank">this link</a>
+- Download Zucks Ad Network SDK from <a href="https://github.com/zucks/ZucksAdNetworkSDK-iOS/releases/latest" target="_blank">this link</a>
 - Download the MoPub mediation adapter from <a href="https://github.com/zucks/ZucksAdNetworkSDK-MoPubAdapter-iOS/releases/latest" target="_blank">this link</a>
 - Add `ZucksAdNetworkSDK.framework` and `ZucksAdNetworkMoPubAdapter.a` to the project
 
