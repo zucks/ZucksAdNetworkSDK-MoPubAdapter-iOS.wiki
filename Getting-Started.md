@@ -7,7 +7,7 @@
 
 ## Supported platforms
 
-iOS 7.0+
+iOS 8.0+
 
 ## Supported Ad formats
 
