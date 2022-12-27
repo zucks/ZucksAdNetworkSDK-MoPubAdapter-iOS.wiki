@@ -1,3 +1,6 @@
+<details>
+<summary>Zucks Ad Network MoPub Mediation Adapter is no longer supported.</summary>
+
 # Getting Started
 
 ## Prerequisites
@@ -82,3 +85,4 @@ Then, run the following command
 - Download the MoPub mediation adapter from <a href="https://github.com/zucks/ZucksAdNetworkSDK-MoPubAdapter-iOS/releases/latest" target="_blank">this link</a>
 - Add `ZucksAdNetworkSDK.framework` and `libZucksAdNetworkMoPubAdapter.a` to the project
 
+</details>
